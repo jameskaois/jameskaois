@@ -43,7 +43,7 @@
 <p align="center"><a href="https://app.hackthebox.com/users/2924947"><img src="https://www.hackthebox.com/badge/image/2924947" alt="My HackTheBox Stats" width="30%" /></a></p>
 
 <p align="center">
-  <a href="https://tryhackme.com/p/jameskaois"><img src="./tryhackme-badge.png" alt="My TryHackMe Stats" width="49%" /></a>
+  <a href="https://tryhackme.com/p/jameskaois"><img src="https://cdn-images.tryhackme.com/public-profile/jameskaois/badge-dark-47b46c1a14d7.png" alt="My TryHackMe Stats" width="49%" /></a>
 
   <!--<a href="https://app.hackthebox.com/public/users/2924947"><img src="https://www.hackthebox.com/badge/image/2924947" alt="My HackTheBox Stats" width="49%" /></a>-->
 </p>
